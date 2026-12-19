@@ -120,7 +120,7 @@ C++17, OpenGL, GLSL, SDL2, CMake.
 
 ## Acknowledgements
 
-The original version was written on top of a supplied C++ and SDL framework with basic maths, image and window code.
+The original version was written on top of a supplied C++ and SDL framework with basic maths, image and window code. This repository is a later restructuring into one code base, which replaces that framework and adds the procedural assets and the tests.
 
 ## References
 
