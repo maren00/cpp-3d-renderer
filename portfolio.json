@@ -1,0 +1,17 @@
+{
+  "title": "3D Renderer in C++",
+  "slug": "cpp-3d-renderer",
+  "tagline": "From drawing a line on a framebuffer to a z-buffered software renderer and GLSL shaders",
+  "category": "Computer Graphics",
+  "tags": ["rasterisation", "software rendering", "z-buffer", "Phong shading", "normal mapping", "shaders"],
+  "tech": ["C++", "OpenGL", "GLSL", "SDL2", "CMake"],
+  "highlights": [
+    "Software pipeline written from the pixel up: line and triangle rasterisation, camera matrices, z-buffer, texturing and Phong shading",
+    "The same scene in OpenGL with GLSL shaders for Gouraud and Phong shading, two lights, specular maps and normal maps",
+    "With the z-buffer and smooth shading, drawing 2,304 triangles in the opposite order changes no pixel by more than 8 of 255 levels"
+  ],
+  "hero_image": "assets/hero.png",
+  "year": 2022,
+  "team_size": 2,
+  "featured": false
+}

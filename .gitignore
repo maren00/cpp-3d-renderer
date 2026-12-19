@@ -1,0 +1,8 @@
+build/
+out/
+*.ppm
+*.exe
+*.dll
+.vs/
+.vscode/
+__pycache__/
